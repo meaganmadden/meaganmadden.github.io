@@ -19,8 +19,8 @@ author_profile: true
 - [Evaluations](/files/teaching/evals_310.pdf)
 </details>
 
-<summary>ECON 101 — Introduction to Economics (Summer 2024)</summary>
 <details markdown="1">
+<summary>ECON 101 — Introduction to Economics (Summer 2024)</summary>
 - [Syllabus](/files/teaching/syllabus_101.pdf)
 - [Evaluations](/files/teaching/evals_101.pdf)
 </details>
