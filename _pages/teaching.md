@@ -8,9 +8,9 @@ author_profile: true
 *University of North Carolina at Chapel Hill, unless otherwise noted.*
 
 #### Teaching Evaluations
-- Summary: [[PDF]](/files/teaching/evals_summary.pdf)
+- Summary: [[Summary]](/files/teaching/evals_summary.pdf)
 - Instructor: [[ECON 345]](/files/teaching/evals_345.pdf), [[ECON 310]](/files/teaching/evals_310.pdf), [[ECON 101]](/files/teaching/evals_101.pdf)
-- Teaching Assistant: [[TA evaluations]](/files/teaching/evals_TA.pdf)
+- Teaching Assistant: [[TA]](/files/teaching/evals_TA.pdf)
 
 #### Instructor
 - ECON 101 - Introduction to Economics (Summer 2024)
