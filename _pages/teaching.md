@@ -9,13 +9,13 @@ author_profile: true
 
 *University of North Carolina at Chapel Hill*
 
-**ECON/MNGT 345 — Public Policy Toward Business**  
+ECON/MNGT 345 — Public Policy Toward Business
 [Syllabus, Summer 2022](/files/teaching/syllabus_345.pdf)
 
-**ECON/MNGT 310 — Microeconomic Theory and Applications**  
+ECON/MNGT 310 — Microeconomic Theory and Applications
 [Syllabus, Spring 2026](/files/teaching/syllabus_310.pdf)
 
-**ECON 101 — Introduction to Economics**  
+ECON 101 — Introduction to Economics
 [Syllabus, Spring 2024](/files/teaching/syllabus_101.pdf)
 
 ## Teaching Evaluations
