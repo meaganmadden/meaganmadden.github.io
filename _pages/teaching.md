@@ -4,15 +4,15 @@ title: "Teaching"
 permalink: /teaching/
 author_profile: true
 ---
-Please see my [teaching portfolio](/files/teaching/evals_summary.pdf) for an overview of my teaching experience, evaluation scores, and selected student comments.
+As evidence of teaching effectiveness, I have compiled a [summary](/files/teaching/evals_summary.pdf) of student evaluation scores and selected student comments.
 
 ### Instructor
 - **ECON 101:** Introduction to Economics (UNC; Summer 2024)<br>
-  [[Evaluations]](/files/teaching/evals_101.pdf)
+  [[Evaluations]](/files/teaching/evals_101.pdf), [[Syllabus]](/files/teaching/syllabus_101.pdf)
 - **ECON 310:** Microeconomic Theory and Applications (UNC; Spring 2026)<br>
-  [[Evaluations]](/files/teaching/evals_310.pdf)
+  [[Evaluations]](/files/teaching/evals_310.pdf), [[Syllabus]](/files/teaching/syllabus_310.pdf)
 - **ECON 345:** Public Policy Toward Business (UNC; Summer 2022)<br>
-  [[Evaluations]](/files/teaching/evals_345.pdf)
+  [[Evaluations]](/files/teaching/evals_345.pdf), [[Syllabus]](/files/teaching/syllabus_345.pdf)
 
 ### Head Teaching Assistant
 - **ECON 101:** Introduction to Economics (UNC; Fall 2026)
