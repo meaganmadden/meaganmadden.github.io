@@ -4,6 +4,7 @@ title: "Teaching"
 permalink: /teaching/
 author_profile: true
 ---
+Please see my [teaching portfolio](/files/teaching/evals_summary.pdf) for an overview of my teaching experience, evaluation scores, and selected student comments.
 
 ### Instructor
 - **ECON 101:** Introduction to Economics (UNC; Summer 2024)<br>
