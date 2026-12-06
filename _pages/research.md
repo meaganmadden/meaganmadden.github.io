@@ -5,8 +5,8 @@ excerpt: ""
 author_profile: true
 ---
 
-### [Job Market Paper](/files/Madden_JMP.pdf)
-Formulary Design and Consumer Choices in Medicare Part D.
+### Working Papers
+Formulary Design and Consumer Choices in Medicare Part D. ([*Job Market Paper*](/files/Madden_JMP.pdf))
 <details>
   <summary>Abstract</summary>
   <p>
@@ -27,7 +27,6 @@ Formulary Design and Consumer Choices in Medicare Part D.
   </p>
 </details>
 
-### Working Papers
 Formulary Restrictions and Drug Rebates: 
 Evidence from Medicare's Protected Drug Classes (with Alex Olssen and Christopher Adams).
 <details>
