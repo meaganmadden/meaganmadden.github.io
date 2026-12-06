@@ -7,7 +7,7 @@ author_profile: true
 
 ### Working Papers
 <details>
-<summary>[Formulary Design and Consumer Choices in Medicare Part D](/files/Madden_JMP.pdf) (Job Market Paper).</summary>
+<summary><a href="/files/Madden_JMP.pdf">Formulary Design and Consumer Choices in Medicare Part D</a> (Job Market Paper).</summary>
     <p>Health insurers use formulary tiering and exclusion to steer patients across competing 
     prescription drugs, and manufacturers pay rebates for formularies that favor their products. 
     This paper studies vertical contracting between Medicare Part D plans and insulin manufacturers 
