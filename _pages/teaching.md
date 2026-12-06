@@ -10,7 +10,7 @@ author_profile: true
 ### Instructor
 - ECON 101 - Introduction to Economics (Summer 2024)
 - ECON 310 - Microeconomic Theory and Applications (Spring 2026)
-- ECON 345 - Public Policy Toward Business (Summer 2022) [[syllabus]](/files/teaching/syllabus_345.pdf)[[evaluations]](/files/teaching/evals_345.pdf)
+- ECON 345 - Public Policy Toward Business (Summer 2022) [[syllabus]](/files/teaching/syllabus_345.pdf),[[evaluations]](/files/teaching/evals_345.pdf)
 
 ### Head Teaching Assistant
 - ECON 101 - Introduction to Economics (Fall 2026)
