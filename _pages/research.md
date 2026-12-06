@@ -6,9 +6,8 @@ author_profile: true
 ---
 
 ### Working Papers
-[Formulary Design and Consumer Choices in Medicare Part D](/files/Madden_JMP.pdf) (Job Market Paper).
 <details>
-  <summary>Abstract</summary>
+  <summary>[Formulary Design and Consumer Choices in Medicare Part D](/files/Madden_JMP.pdf) (Job Market Paper).</summary>
   <p>
     Health insurers use formulary tiering and exclusion to steer patients across competing 
     prescription drugs, and manufacturers pay rebates for formularies that favor their products. 
@@ -27,10 +26,8 @@ author_profile: true
   </p>
 </details>
 
-Formulary Restrictions and Drug Rebates: 
-Evidence from Medicare's Protected Drug Classes (with Alex Olssen and Christopher Adams).
 <details>
-  <summary>Abstract</summary>
+  <summary>Formulary Restrictions and Drug Rebates: Evidence from Medicare's Protected Drug Classes (with Alex Olssen and Christopher Adams).</summary>
   <p>Selective contracting with healthcare providers is a common tool used to control costs. 
     In the context of pharmacy benefits, health insurers often design restrictive drug
     formularies and negotiate rebates from drug manufacturers in exchange for preferable 
