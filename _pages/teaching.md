@@ -8,9 +8,12 @@ author_profile: true
 *University of North Carolina at Chapel Hill, unless otherwise noted.*
 
 ### Instructor
-- **ECON 101:** Introduction to Economics (Summer 2024) [[syllabus]](/files/teaching/syllabus_101.pdf),[[evaluations]](/files/teaching/evals_101.pdf)
-- **ECON 310:** Microeconomic Theory and Applications (Spring 2026)[[syllabus]](/files/teaching/syllabus_310.pdf),[[evaluations]](/files/teaching/evals_310.pdf)
-- **ECON 345:** Public Policy Toward Business (Summer 2022) [[syllabus]](/files/teaching/syllabus_345.pdf),[[evaluations]](/files/teaching/evals_345.pdf)
+- **ECON 101:** Introduction to Economics (Summer 2024)
+  [[Evaluations]](/files/teaching/evals_101.pdf)
+- **ECON 310:** Microeconomic Theory and Applications (Spring 2026)
+  [[Evaluations]](/files/teaching/evals_310.pdf)
+- **ECON 345:** Public Policy Toward Business (Summer 2022)
+  [[Evaluations]](/files/teaching/evals_345.pdf)
 
 ### Head Teaching Assistant
 - ECON 101 - Introduction to Economics (Fall 2026)
