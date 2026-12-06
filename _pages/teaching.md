@@ -4,7 +4,7 @@ title: "Teaching"
 permalink: /teaching/
 author_profile: true
 ---
-As evidence of teaching effectiveness, I have compiled a [summary](/files/teaching/evals_summary.pdf) of student evaluation scores and selected student comments.
+For evidence of teaching effectiveness, please see my [student evaluations](/files/teaching/evals_summary.pdf), including summary scores, selected student comments, and original evaluation reports.
 
 ### Instructor
 - **ECON 101:** Introduction to Economics (UNC; Summer 2024)<br>
