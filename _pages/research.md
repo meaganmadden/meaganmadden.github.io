@@ -6,7 +6,7 @@ author_profile: true
 ---
 
 ### Working Papers
-Formulary Design and Consumer Choices in Medicare Part D. ([*Job Market Paper*](/files/Madden_JMP.pdf))
+[Formulary Design and Consumer Choices in Medicare Part D](/files/Madden_JMP.pdf) (Job Market Paper).
 <details>
   <summary>Abstract</summary>
   <p>
